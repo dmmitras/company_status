@@ -2,7 +2,7 @@
 
 Classification python code, for companies status (AIDA University of Macedonia) 
 
-## Check report for details and results
+# Check report for details and results
 GitHub Repository: https://github.com/dimitrismitras/aida_company_status
 
 ## Authors:
