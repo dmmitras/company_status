@@ -17,7 +17,7 @@ The two basic categories of machine learning are supervised and unsupervised mac
 ### Problem description
 We want to train a model that best predicts whether a company is healthy or will go bankrupt based on performance and activity indicators of the company. This is a binary classification problem.
 
-## Dataset description
+### Dataset description
 The performance of the classification algorithms will be studied in a dataset named “Dataset2Use_Assignment1” that contains 10716 observations and 13 columns. We are interested in the performance indicators of the companies (columns from A to H) and three binary indicators of activities (columns from I to K) which are referred to as features, input variables, or predictors of the dataset. The target variable for the models is the status of the company (healthy is coded with 1, and bankrupt is coded with 2).
 
 ### Classification methods used in this work
